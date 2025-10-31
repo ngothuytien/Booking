@@ -1,0 +1,219 @@
+.custom-datepicker {
+  .ant-picker-dropdown {
+    top: 1.5rem !important;
+    left: 50% !important;
+    transform: translateX(-50%);
+    animation: none !important;
+
+    .ant-picker-cell {
+      .ant-picker-cell-inner {
+        @apply rounded-full;
+        &:before {
+          border-radius: inherit;
+        }
+      }
+    }
+    @media (max-width: 575px) {
+      @apply w-screen;
+      top: 2.5rem !important;
+
+      .ant-picker-panel-container {
+        @apply w-full;
+        box-shadow: 0 6px 16px 0 rgba(0, 0, 0, 0.08),
+          0 3px 6px -4px rgba(0, 0, 0, 0.12);
+        .ant-picker-date-panel,
+        .ant-picker-week-panel,
+        .ant-picker-month-panel,
+        .ant-picker-year-panel,
+        .ant-picker-decade-panel,
+        .ant-picker-content {
+          @apply w-full;
+        }
+      }
+    }
+  }
+}
+
+.ant-picker-dropdown {
+  &.form-date-picker {
+    .ant-picker-cell {
+      .ant-picker-cell-inner {
+        @apply rounded-full;
+        &:before {
+          border-radius: inherit;
+        }
+      }
+    }
+
+    .ant-picker-panel-container {
+      .ant-picker-date-panel {
+        @apply w-full;
+        .ant-picker-header {
+          @apply w-full;
+        }
+        .ant-picker-content {
+          @apply w-full;
+        }
+      }
+    }
+  }
+}
+
+.ant-picker {
+  &.form-date-picker {
+    .ant-picker-input > input {
+      font-size: 16px;
+    }
+  }
+}
+
+.date-range-container {
+  position: relative;
+  display: inline-block;
+  border-radius: 0.5rem;
+  width: 100% !important;
+}
+
+.rdrCalendarWrapper {
+  border-radius: 0.5rem;
+}
+
+.rdrDayToday .rdrDayNumber span:after {
+  height: 0px !important;
+}
+
+.date-range-select {
+  position: relative;
+  transform: scale(0);
+  transform-origin: top left;
+  transition: transform 0.3s ease, z-index 0.3s ease, opacity 0.3s ease;
+  opacity: 0;
+  z-index: -1;
+  background-color: white; /* Background color for the box */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 0.5rem;
+}
+
+.date-range-open {
+  transform: scale(1);
+  opacity: 1;
+  z-index: 1000;
+}
+
+.rdrDateRangePickerWrapper {
+  .rdrDefinedRangesWrapper,
+  .rdrDateDisplayWrapper {
+    display: none;
+  }
+
+  .rdrCalendarWrapper {
+    .rdrMonth {
+      width: 100%;
+      padding: 5px;
+    }
+  }
+
+  .rdrWeekDay {
+    width: 57px;
+    height: 31px;
+  }
+
+  .rdrDay {
+    top: 0;
+    bottom: 0;
+    height: 44px;
+  }
+
+  .rdrDay:has(.rdrInRange) .rdrDayNumber > span {
+    color: black !important;
+  }
+
+  .rdrDayStartOfWeek .rdrStartEdge,
+  .rdrDayStartOfWeek .rdrEndEdge,
+  .rdrDayEndOfWeek .rdrStartEdge,
+  .rdrDayEndOfWeek .rdrEndEdge,
+  .rdrDayStartOfMonth .rdrStartEdge,
+  .rdrDayStartOfMonth .rdrEndEdge,
+  .rdrDayEndOfMonth .rdrEndEdge,
+  .rdrDayEndOfMonth .rdrStartEdge,
+  .rdrStartEdge,
+  .rdrEndEdge {
+    background-color: #4A8854;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    top: 0;
+    left: 6px;
+    z-index: 3;
+    span {
+      color: white !important;
+    }
+  }
+
+  .rdrInRange {
+    background-color: #EDF3EE;
+    top: 0;
+    z-index: 1;
+    height: 44px;
+  }
+
+  .rdrDay:has(.rdrStartEdge) {
+    background: linear-gradient(to left, #EDF3EE 50%, transparent 50%);
+  }
+
+  .rdrDay:has(.rdrEndEdge) {
+    background: linear-gradient(to right, #EDF3EE 50%, transparent 50%);
+  }
+
+  .rdrDay:has(.rdrStartEdge):has(.rdrEndEdge) {
+    background: none;
+  }
+
+  .rdrDayStartOfMonth:has(.rdrEndEdge),
+  .rdrDayEndOfMonth:has(.rdrStartEdge),
+  .rdrDayEndOfWeek:has(.rdrStartEdge),
+  .rdrDayStartOfWeek:has(.rdrEndEdge) {
+    background: none !important;
+  }
+
+  .rdrDayNumber span{
+    z-index: 3;
+  }
+
+  .rdrDayHovered {
+    .rdrDayNumber{
+      background-color: #EDF3EE;
+      top: 0;
+      left: 6.5px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+    }
+  }
+
+  .rdrInDayPreview {
+    border: unset;
+  }
+
+  .rdrDayStartPreview,
+  .rdrDayEndPreview,
+  .rdrDayInPreview {
+    border: unset;
+  }
+
+  .rdrDateRangePickerWrapper,
+  .rdrCalendarWrapper{
+    width: 100% !important;
+  }
+
+  @media (max-width: 768px) {
+    .rdrDateRangePickerWrapper,
+    .rdrCalendarWrapper{
+      width: 87% !important;
+    }
+  }
+
+  .rdrDayPassive {
+    visibility: hidden;
+  }
+}

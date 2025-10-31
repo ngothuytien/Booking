@@ -1,0 +1,34 @@
+.ant-checkbox {
+  @apply translate-y-0;
+
+  &::after {
+    display: none !important;
+  }
+
+  .ant-checkbox-inner {
+    @apply w-5 h-5 rounded-md;
+
+    &::after {
+      inset-inline-start: 27.5%;
+      transition: all 0.1s ease-in !important;
+    }
+  }
+
+  &.ant-checkbox-indeterminate {
+    .ant-checkbox-inner {
+      @apply bg-primary-green-100 border-primary-green-100 #{!important};
+
+      &::after {
+        inset-inline-start: 50%;
+        border: 0 solid white !important;
+        border-bottom-width: 2px !important;
+        height: 0;
+        transition: all 0.1s ease-out !important;
+      }
+    }
+  }
+
+  & + span {
+    flex: 1;
+  }
+}

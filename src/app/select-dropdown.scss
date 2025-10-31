@@ -1,0 +1,51 @@
+.ant-select-dropdown {
+  @apply px-0 overflow-visible;
+  min-width: min-content !important;
+
+  .ant-select-item {
+    @apply rounded-none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+
+    & + .ant-select-item {
+      @apply border-t border-t-primary-green-400;
+    }
+  }
+
+  &::after {
+    content: "";
+    height: 0;
+    width: 0;
+    border: 3px solid white;
+    position: absolute;
+    rotate: 45deg;
+  }
+
+  &.ant-select-dropdown-placement-bottomLeft::after {
+    top: -3px;
+    left: 1rem;
+    border-bottom-color: transparent;
+    border-right-color: transparent;
+  }
+
+  &.ant-select-dropdown-placement-bottomRight::after {
+    top: -3px;
+    right: 1rem;
+    border-bottom-color: transparent;
+    border-right-color: transparent;
+  }
+
+  &.ant-select-dropdown-placement-topLeft::after {
+    bottom: -3px;
+    left: 1rem;
+    border-top-color: transparent;
+    border-left-color: transparent;
+  }
+
+  &.ant-select-dropdown-placement-topRight::after {
+    bottom: -3px;
+    right: 1rem;
+    border-top-color: transparent;
+    border-left-color: transparent;
+  }
+}

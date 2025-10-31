@@ -1,0 +1,217 @@
+{
+  "title": "BookingCampus - Administration",
+  "actions": {
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "save": "Save",
+    "save_add_new": "Save & Add New",
+    "select": "Select",
+    "deselect": "Deselect",
+    "ok": "Ok",
+    "logout": "Logout"
+  },
+  "components": {
+    "color_picker": {
+      "title": "Select Color",
+      "help_text_1": "Default service color",
+      "help_text_2": "We will automatically set service color"
+    }
+  },
+  "services": {
+    "menu_title": "Services",
+    "add_title": "Add Service",
+    "edit_title": "Edit Service",
+    "delete_modal": {
+      "title": "Delete Service?",
+      "description": "By deleting service you will lose all info, photos etc. This action cannot be undone."
+    },
+    "not_found": "No service found",
+    "screen_list": {
+      "title": "Services & Categories",
+      "add_service": "New Service",
+      "add_category": "New Category",
+      "search_box_placeholder": "Search in services…"
+    },
+    "notification": {
+      "added": "Service has been added",
+      "add_failed": "Add service failed",
+      "updated": "Service has been updated",
+      "update_failed": "Update service failed",
+      "deleted": "Service has been deleted",
+      "delete_failed": "Delete service failed"
+    },
+    "fields": {
+      "name": {
+        "title": "Service name",
+        "placeholder": "Enter name",
+        "help": "Keep it simple. This is about making sure customers can find and book services you offer, so use the recognizable industry name whenever possible. You can get more specific in the Service Description"
+      },
+      "category": "Category",
+      "popular": {
+        "title": "Popular Service",
+        "help": "The service will be shown on your website as \"Popular Service\""
+      },
+      "duration_price": {
+        "title": "Duration / Pricing",
+        "hour": "Hour(s)",
+        "minute": "Minutes",
+        "price_type": "Price type",
+        "price": "Price"
+      },
+      "colour": {
+        "title": "Service colour",
+        "help": "Choose color for your each service"
+      },
+      "media": "Media",
+      "description": {
+        "title": "Service description",
+        "placeholder": "Example: This relaxing service includes a herbal soak.",
+        "help": "Explain what your customers can expect when they book this service. Share the tools, resources, and products you use, or anything else that will help them understand the experience."
+      },
+      "staff": {
+        "title": "Staff",
+        "message": "Please choose staffs"
+      }
+    }
+  },
+  "service_category": {
+    "add_title": "Add Category",
+    "delete_modal": {
+      "title": "Delete Category?",
+      "description": "Action cannot be undone"
+    },
+    "notification": {
+      "added": "Category has been added",
+      "add_failed": "Add category failed",
+      "updated": "Category has been updated",
+      "update_failed": "Update category failed",
+      "deleted": "Category has been deleted",
+      "delete_failed": "Delete category failed"
+    },
+    "fields": {
+      "name": {
+        "title": "Category name",
+        "placeholder": "Category name"
+      }
+    }
+  },
+
+  "staff": {
+    "menu_title": "Staffs",
+    "add_title": "Add Staff",
+    "edit_title": "Edit Staff",
+    "delete_modal": {
+      "title": "Delete Staff?",
+      "description": "You are about to remove {name} from your Staff members."
+    },
+    "delete_leave_modal": {
+      "title": "Delete Leave?",
+      "description": "Are you sure you want to delete this leave?"
+    },
+    "not_found": "No staff found",
+    "no_service_assigned": "Assign services for this Staffer to be avaiable for booking",
+    "no_working_hour_set": "The amount of the time staff can work",
+    "no_block_leave": "Block the date when staff does not work",
+    "assign_services": "Assign Services",
+    "select_time": "Select Time",
+    "working_hours": "Working hours",
+    "block_leave": "Block Leave",
+    "add_new_leave": "Add New Leave",
+    "edit_leave": "Edit Leave",
+    "edit_time": "Edit time",
+    "screen_list": {
+      "title": "Staff Members",
+      "search_box_placeholder": "Search for staff member"
+    },
+    "select_service_modal": {
+      "title": "Service"
+    },
+    "notification": {
+      "added": "Staff has been added",
+      "add_failed": "Add staff failed",
+      "updated": "Staff has been updated",
+      "update_failed": "Update staff failed",
+      "deleted": "Staff has been deleted",
+      "delete_failed": "Delete staff failed"
+    },
+    "fields": {
+      "name": {
+        "title": "Staff Name",
+        "placeholder": "Enter name"
+      },
+      "phone_number": {
+        "title": "Phone number",
+        "placeholder": "Enter number"
+      },
+      "email": {
+        "title": "Email",
+        "placeholder": "Enter email"
+      }
+    }
+  },
+  "scheduler": {
+    "today": "Today",
+    "current": "Current",
+    "all-staff": "ALL STAFF",
+    "closed": "Closed",
+    "screen_list": {
+      "title": "Appointments"
+    }
+  },
+  "client": {
+    "menu_title": "Clients",
+    "add_title": "Add Client",
+    "edit_title": "Edit Client",
+    "general_information": "General information",
+    "about_client": "About Client",
+    "about_client_optional": "About Client (Optional)",
+    "view": "View",
+    "redo": "Redo",
+    "single": "Client",
+    "appointment_not_found": "No appointment found",
+    "payment_not_found": "No payment found",
+    "delete_modal": {
+      "title": "Delete Client?",
+      "description": "You are about to remove {name} from your Client members."
+    },
+    "not_found": "No client found",
+    "screen_list": {
+      "title": "Clients",
+      "search_box_placeholder": "Search client"
+    },
+    "notification": {
+      "added": "Client has been added",
+      "add_failed": "Add client failed",
+      "updated": "Client has been updated",
+      "update_failed": "Update client failed",
+      "deleted": "Client has been deleted",
+      "delete_failed": "Delete client failed"
+    },
+    "fields": {
+      "name": {
+        "title": "Full Name",
+        "placeholder": "Enter your full name"
+      },
+      "phone_number": {
+        "title": "Phone number",
+        "placeholder": "Enter phone number"
+      },
+      "email": {
+        "title": "Email (Optional)",
+        "placeholder": "example@email.com"
+      },
+      "birthday": {
+        "title": "Birthday",
+        "placeholder": "Select birthday"
+      },
+      "address": {
+        "title": "Address",
+        "placeholder": "Enter address"
+      },
+      "note": {
+        "title": "Note",
+        "placeholder": "Enter note"
+      }
+    }
+  }
+}

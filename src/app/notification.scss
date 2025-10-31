@@ -1,0 +1,73 @@
+// Ant notification
+.ant-notification {
+  &.ant-notification-top {
+    top: 6rem !important;
+    width: 868px !important;
+    max-width: calc(100vw - 2rem) !important;
+    left: 1rem !important;
+    transform: translateX(0) !important;
+
+    @screen sm {
+      left: 96px !important;
+      max-width: calc(100vw - 8rem) !important;
+    }
+
+    .ant-notification-notice {
+      width: 100% !important;
+      margin-inline-start: 0 !important;
+    }
+
+    .ant-notification-notice-wrapper {
+      width: 100%;
+      left: 50%;
+    }
+  }
+
+  .ant-notification-notice {
+    border-radius: 0.5rem;
+
+    .ant-notification-notice-close {
+      display: none !important;
+    }
+
+    .ant-notification-notice-icon {
+      @apply top-1/2 -translate-y-1/2;
+    }
+
+    &-success {
+      background: theme("colors.primary-green.400") !important;
+      .ant-notification-notice-message,
+      .ant-notification-notice-description {
+        color: theme("colors.primary-green.100") !important;
+      }
+    }
+
+    &-error {
+      background: theme("colors.danger.400") !important;
+      .ant-notification-notice-message,
+      .ant-notification-notice-description {
+        color: theme("colors.danger.100") !important;
+      }
+    }
+
+    &-warning {
+      background: theme("colors.warning.400") !important;
+      .ant-notification-notice-message,
+      .ant-notification-notice-description {
+        color: theme("colors.warning.100") !important;
+      }
+    }
+
+    &-info {
+      background: theme("colors.blue.400") !important;
+      .ant-notification-notice-message,
+      .ant-notification-notice-description {
+        color: theme("colors.blue.100") !important;
+      }
+    }
+  }
+
+  .ant-notification-top-disable-hover {
+    pointer-events: none;
+  }
+}

@@ -1,0 +1,192 @@
+@import "antd/dist/reset.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  color: inherit;
+  outline: none !important;
+
+  &:focus,
+  &:focus-visible {
+    outline: none !important;
+  }
+}
+
+html,
+.ant-layout * {
+  @apply font-nunito leading-[1.4];
+
+  a {
+    @apply text-neutral-200;
+    &:hover {
+      @apply text-neutral-100;
+    }
+  }
+}
+
+html {
+  @apply text-neutral-200;
+
+  p {
+    margin-bottom: 0;
+  }
+
+  body {
+    @apply text-sm;
+    height: auto;
+    width: 100% !important;
+    overflow: auto !important;
+
+    &.modal-open {
+      overflow: hidden !important;
+
+      @screen lg {
+        overflow: auto !important;
+      }
+    }
+  }
+}
+c h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-bottom: 0;
+}
+
+.ant-btn {
+  @apply rounded border-gray-light;
+}
+
+.ant-modal-wrap {
+  bottom: unset !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+}
+
+// Ant inputs shadow
+.ant-input:focus,
+.ant-input-focused,
+.ant-input-number-focused {
+  @apply shadow-none outline-[0];
+}
+
+@import "./notification.scss";
+@import "./select-dropdown.scss";
+@import "./checkbox.scss";
+@import "./datepicker.scss";
+
+body {
+  &::before {
+    @apply opacity-0 invisible fixed inset-0 bg-white z-[9999999] transition-all duration-300 pointer-events-none;
+    content: "";
+  }
+
+  #first-load-loading {
+    @apply text-5xl fixed top-1/2 left-1/2 z-[99999999] text-primary-green-100;
+    @apply opacity-0 invisible transition-all duration-300 pointer-events-none;
+
+    .loading-wrapper {
+      width: fit-content;
+      height: fit-content;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      @apply text-primary-green-100;
+      .loading-icon,
+      .loading-text {
+        display: inline-block;
+      }
+      .loading-icon {
+        width: 3rem;
+        height: 3rem;
+      }
+    }
+  }
+
+  &:has(.ant-modal-open),
+  &:has(.ant-drawer-open) {
+    overflow: hidden !important;
+  }
+}
+
+body.loading {
+  @apply h-[100dvh];
+  overflow: hidden !important;
+  &::before {
+    @apply opacity-100 visible;
+  }
+
+  #first-load-loading {
+    @apply opacity-100 visible;
+  }
+}
+
+// hide scroll-bar
+@layer utilities {
+  @variants responsive {
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    /* Hide scrollbar for IE, Edge and Firefox */
+    .no-scrollbar {
+      -ms-overflow-style: none; /* IE and Edge */
+      scrollbar-width: none; /* Firefox */
+    }
+  }
+
+  .main-scrollbar {
+    &::-webkit-scrollbar {
+      @apply w-1;
+    }
+    &::-webkit-scrollbar-thumb {
+      @apply bg-neutral-400;
+    }
+  }
+}
+
+.ant-drawer:not(.ant-drawer-checkout).ant-drawer-open,
+.drawer-open {
+  .ant-drawer-content-wrapper {
+    width: 100% !important;
+  }
+  @screen sm {
+    .scheduler-content {
+      padding-right: 378px;
+    }
+    .ant-drawer-content-wrapper {
+      width: 378px !important;
+    }
+  }
+}
+
+.ant-drawer-checkout {
+  @media (max-width: 1024px) {
+    .ant-drawer-content-wrapper {
+      width: 300px !important;
+    }
+  }
+
+  @media (max-width: 765px) {
+    .ant-drawer-content-wrapper {
+      width: 100% !important;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .ant-detail-draw {
+    width: 300px !important;
+  }
+}
+
+@media (min-width: 1025px) {
+  .ant-detail-draw {
+    width: 379px !important;
+  }
+}
